@@ -1,75 +1,51 @@
-# Hi, I'm Haneef Rupalagudi 👋
+# Haneef Rupalagudi
 
-### Python Developer | AI/ML Enthusiast | Software Engineer
+### Python & AI/ML Developer | IEEE Researcher
 
-I build Python-based applications and explore practical machine-learning solutions. My interests include software development, data analysis, and applied AI.
+I build Python applications, explore applied machine learning, and make technical concepts accessible through hands-on learning. My interests include predictive analytics, web development and LLM integration.
 
-- 💻 **Core focus:** Python, problem solving, and software development
-- 🤖 **AI/ML:** Data preprocessing, model training and evaluation, Scikit-learn, and XGBoost
-- 📊 **Data:** Pandas, NumPy, and data visualization
-- 🌐 **Application development:** Streamlit and web technologies
-- 🧠 **Generative AI:** Prompt engineering, LLM integration, and transformer fundamentals
-- 🏢 **Experience:** Associate Software Engineer at Test Yantra
-
----
+[Portfolio](https://rupalagudihaneef.github.io/haneefrupalagudi.github.io/) · [LinkedIn](https://www.linkedin.com/in/haneef-rupalagudi-573b2b262/) · [LeetCode](https://leetcode.com/u/haneefrupalagudi/)
 
 ## Featured projects
 
-### [Student Dropout Risk Predictor](https://github.com/RupalagudiHaneef/student-dropout-predictor)
-A Streamlit machine-learning application that estimates student outcomes using academic, financial, and demographic information.
+| Project | Technologies | Explore |
+| --- | --- | --- |
+| Student Dropout Risk Predictor | Python, XGBoost, Scikit-learn, Streamlit | [Code](https://github.com/RupalagudiHaneef/student-dropout-predictor) · [Live app](https://student-dropout-predictor-zrxsfxmbifcja6thbbf5dg.streamlit.app) |
+| Sleep Disorder Classification research | Ensemble ML, Random Forest, SVC, XGBoost | [Research repository](https://github.com/RupalagudiHaneef/sleep-disorder-analysis) · [IEEE paper](https://ieeexplore.ieee.org/document/10864175) |
+| Gemini AI Q&A training notebook | Python, Gemini API, Google Colab | [Notebook](https://github.com/RupalagudiHaneef/Django-survey-project/blob/main/Agentic_AI_Training.ipynb) · [Open in Colab](https://colab.research.google.com/github/RupalagudiHaneef/Django-survey-project/blob/main/Agentic_AI_Training.ipynb) |
+| Student Report Card | Python, control flow, collections | [Code](https://github.com/RupalagudiHaneef/student-report-card) |
+| Django Survey Project | Python, Django | [Code](https://github.com/RupalagudiHaneef/Django-survey-project) |
 
-- Python, Pandas, Scikit-learn, XGBoost, and Streamlit
-- Dataset: 4,424 records and 35 features
-- Reported model accuracy: 77.4%
-- [Try the live application](https://student-dropout-predictor-zrxsfxmbifcja6thbbf5dg.streamlit.app)
+The dropout project reports 77.4% accuracy; sleep classification research reports 92%. These are reported figures, not independently reproduced results. The sleep analysis repository currently contains documentation rather than runnable research code. The Gemini notebook demonstrates basic LLM integration, not autonomous agent behavior, and requires your own API key.
 
-### [Sleep Disorder Analysis](https://github.com/RupalagudiHaneef/sleep-disorder-analysis)
-A Python data-analysis project exploring sleep patterns and health and lifestyle factors through data preparation and exploratory analysis.
+## Technical toolkit
 
-- Python, Pandas, NumPy, Matplotlib, and SQL
+| Area | Tools and concepts |
+| --- | --- |
+| Programming | Python, Java, SQL, OOP |
+| Applied ML | Scikit-learn, XGBoost, Random Forest, SVC, ensemble methods |
+| Data analytics | Pandas, NumPy, Matplotlib, Seaborn, EDA |
+| Generative AI | Gemini API, prompt engineering, LLM integration, transformer fundamentals |
+| Apps and tools | Streamlit, Django, HTML, CSS, Git, GitHub, Colab, VS Code |
 
-### [Personal portfolio](https://rupalagudihaneef.github.io/haneefrupalagudi.github.io/)
-Explore my background, skills, projects, and experience.
+## Experience and technical training
 
----
+**Associate Software Engineer — Python & Data Analytics Trainer**  
+Test Yantra · August 2025 – March 2026 (as listed in my portfolio)
+
+- Python programming, data preprocessing, model training and evaluation.
+- Hands-on technical learning with Python and data analytics.
+- Introductory LLM integration and prompt engineering exercises.
+
+Explore my [Python practice application](https://github.com/RupalagudiHaneef/student-report-card) and [Gemini training notebook](https://github.com/RupalagudiHaneef/Django-survey-project/blob/main/Agentic_AI_Training.ipynb).
 
 ## Research
 
-**Sleep disorder classification using ensemble machine-learning models**  
+**Sleep Disorder Classification using Ensemble Machine Learning Models**  
 [View publication on IEEE Xplore](https://ieeexplore.ieee.org/document/10864175)
 
----
+## Connect
 
-## Problem solving
+Open to opportunities in Python development, applied AI/ML, software engineering and data analytics.
 
-I practice data structures and algorithms and work on coding challenges to strengthen my problem-solving skills.
-
-- [View my LeetCode profile](https://leetcode.com/u/haneefrupalagudi/)
-
----
-
-## Tech stack
-
-**Languages:** Python, Java, SQL  
-**Machine learning:** Scikit-learn, XGBoost  
-**Data analysis:** Pandas, NumPy, Matplotlib  
-**Apps and web:** Streamlit, HTML, CSS  
-**AI:** Prompt engineering, LLM integration, transformer fundamentals  
-**Tools:** Git, GitHub, Jupyter Notebook, VS Code
-
----
-
-## Connect with me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/haneef-rupalagudi-573b2b262)
-
-- [LinkedIn profile](https://www.linkedin.com/in/haneef-rupalagudi-573b2b262/)
-- [LeetCode](https://leetcode.com/u/haneefrupalagudi/)
-- [Portfolio](https://rupalagudihaneef.github.io/haneefrupalagudi.github.io/)
-- [GitHub](https://github.com/RupalagudiHaneef)
-
-I'm interested in fresher opportunities in **Python development, software engineering, AI/ML, and data-related roles**.
-
----
-
-*Thanks for visiting my profile!*
+[Portfolio](https://rupalagudihaneef.github.io/haneefrupalagudi.github.io/) · [LinkedIn](https://www.linkedin.com/in/haneef-rupalagudi-573b2b262/) · [LeetCode](https://leetcode.com/u/haneefrupalagudi/)
